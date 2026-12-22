@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us - TopTank</title>
+    <style>
+        :root {
+            --yellow: #ffef40;
+            --blue: #1d77ba;
+            --navy: #17324d;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #263238;
+            background: #f5f7f8;
+        }
+        header {
+            background: var(--navy);
+            border-bottom: 5px solid var(--yellow);
+        }
+        .nav {
+            max-width: 1160px;
+            margin: auto;
+            min-height: 78px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+        }
+        .nav img { max-height: 58px; }
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        main {
+            max-width: 1160px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        h1 {
+            margin: 0 0 28px;
+            color: var(--navy);
+            text-align: center;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 380px 1fr;
+            gap: 24px;
+        }
+        .contact-card,
+        .map-card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, .08);
+            overflow: hidden;
+        }
+        .contact-card { padding: 28px; }
+        .contact-card h2 {
+            margin-top: 0;
+            color: var(--blue);
+        }
+        .contact-card p {
+            line-height: 1.7;
+            margin: 10px 0 18px;
+        }
+        .contact-card a {
+            color: var(--blue);
+            text-decoration: none;
+        }
+        .map-card iframe {
+            width: 100%;
+            height: 520px;
+            border: 0;
+            display: block;
+        }
+        @media (max-width: 800px) {
+            .contact-grid { grid-template-columns: 1fr; }
+            .map-card iframe { height: 420px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="nav" aria-label="Main navigation">
+            <a href="index.html" aria-label="TopTank home">
+                <img src="TopTank-Website-Logos-04.png" alt="TopTank">
+            </a>
+            <a href="index.html">Back to Home</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+        <div class="contact-grid">
+            <section class="contact-card" aria-label="TopTank contact details">
+                <h2>Nairobi Office</h2>
+                <p><strong>Address:</strong><br>Parkside Towers, Mombasa Road, Nairobi</p>
+                <p><strong>Phone:</strong><br><a href="tel:0751511091">0751511091</a></p>
+
+                <h2>Mombasa Office</h2>
+                <p><strong>Address:</strong><br>Lecol Building, Mbaraki Road, Mombasa</p>
+                <p><strong>Phone:</strong><br><a href="tel:0751511091">0751511091</a></p>
+
+                <h2>Email</h2>
+                <p><a href="mailto:mailtoptanklimited254@gmail.com">mailtoptanklimited254@gmail.com</a></p>
+            </section>
+
+            <section class="map-card" aria-label="TopTank Nairobi location on a map">
+                <iframe
+                    title="TopTank Nairobi location map"
+                    src="https://www.google.com/maps?q=Parkside+Towers+Mombasa+Road+Nairobi+Kenya&z=14&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

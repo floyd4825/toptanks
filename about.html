@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us - TopTank</title>
+    <style>
+        :root {
+            --yellow: #ffef40;
+            --blue: #274286;
+            --navy: #17324d;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #263238;
+            background: #f5f7f8;
+        }
+        header {
+            background: var(--navy);
+            border-bottom: 5px solid var(--yellow);
+        }
+        .nav {
+            max-width: 1160px;
+            margin: auto;
+            min-height: 78px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 10px 20px;
+        }
+        .nav img { max-height: 58px; }
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        main {
+            max-width: 1160px;
+            margin: 50px auto;
+            padding: 0 20px 60px;
+        }
+        .hero {
+            background: var(--blue);
+            color: #fff;
+            border-radius: 10px;
+            padding: 46px;
+            margin-bottom: 24px;
+        }
+        .hero h1 { margin: 0 0 12px; font-size: 42px; }
+        .hero p { max-width: 760px; margin: 0; font-size: 18px; line-height: 1.7; }
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .info-card {
+            background: #fff;
+            border-radius: 8px;
+            padding: 28px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, .08);
+        }
+        .info-card h2 { margin-top: 0; color: var(--blue); }
+        .info-card p, .info-card li { line-height: 1.7; }
+        .info-card ul { margin: 12px 0 0; padding-left: 20px; }
+        .story {
+            grid-column: 1 / -1;
+        }
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+        }
+        .actions a {
+            display: inline-block;
+            padding: 12px 18px;
+            border-radius: 5px;
+            background: var(--blue);
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .actions a:last-child { background: #25d366; }
+        @media (max-width: 800px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .story { grid-column: auto; }
+            .hero { padding: 30px 24px; }
+            .hero h1 { font-size: 34px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="nav" aria-label="Main navigation">
+            <a href="index.html" aria-label="TopTank home">
+                <img src="TopTank-Website-Logos-04.png" alt="TopTank">
+            </a>
+            <a href="index.html">Back to Home</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>About TopTank</h1>
+            <p>TopTank is a Kenyan manufacturer of durable water storage and plastic products, designed for homes, farms, institutions and businesses.</p>
+        </section>
+
+        <div class="about-grid">
+            <article class="info-card story">
+                <h2>Made in Kenya</h2>
+                <p>Our tanks are manufactured using rotational moulding technology and food-grade polyethylene. This process produces strong, seamless containers that support safe, reliable water storage.</p>
+                <p>TopTank products are built for Kenyan conditions, with resistance to sunlight, everyday weather exposure and demanding outdoor use.</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Our Quality</h2>
+                <ul>
+                    <li>Food-grade polyethylene</li>
+                    <li>Durable, seamless construction</li>
+                    <li>UV-resistant materials</li>
+                    <li>Sizes for domestic and commercial use</li>
+                </ul>
+            </article>
+
+            <article class="info-card">
+                <h2>Where We Serve</h2>
+                <p>TopTank serves residential, agricultural, institutional and commercial customers throughout Kenya.</p>
+                <p>Delivery availability and costs depend on the tank size and destination. Our team can confirm details when you place an order.</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Why Choose TopTank</h2>
+                <ul>
+                    <li>Wide range of tank capacities</li>
+                    <li>Quality manufacturing in Kenya</li>
+                    <li>Convenient WhatsApp ordering</li>
+                    <li>Support for standard and custom requirements</li>
+                </ul>
+                <div class="actions">
+                    <a href="index.html#tanks">View Tanks</a>
+                    <a href="https://wa.me/254751511091" target="_blank" rel="noopener">Contact Us on WhatsApp</a>
+                </div>
+            </article>
+        </div>
+    </main>
+</body>
+</html>
